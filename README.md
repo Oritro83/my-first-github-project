@@ -1,4 +1,4 @@
-# my-first-github-project
+aust-eee-engineering-portfolio
 My first GitHub learning project
 
 # Hello, I'm an EEE Student from AUST!
